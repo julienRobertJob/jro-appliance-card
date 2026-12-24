@@ -1,0 +1,26 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the tag matches JRO_VERSION
+        run: |
+          TAG="${GITHUB_REF_NAME#v}"
+          grep -q "const JRO_VERSION = \"${TAG}\";" jro-appliance-card.js \
+            || { echo "Tag v${TAG} does not match JRO_VERSION in jro-appliance-card.js"; exit 1; }
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: jro-appliance-card.js
+          generate_release_notes: true

@@ -1,0 +1,65 @@
+# Vues à ajouter sous "views:" du dashboard jro-dev
+  - title: appliance-states
+    path: appliance-states
+    type: sections
+    sections:
+      - type: grid
+        cards:
+          - type: custom:jro-appliance-card
+            name: Washer
+            appliance: washer
+            power: sensor.demo_washer_power
+            switch: switch.demo_washer
+            running: input_boolean.demo_washer
+          - type: custom:jro-appliance-card
+            name: Dryer
+            appliance: dryer
+            power: sensor.demo_dryer_power
+            switch: switch.demo_dryer
+            running: input_boolean.demo_dryer
+          - type: custom:jro-appliance-card
+            name: Dishwasher
+            appliance: dishwasher
+            power: sensor.demo_dishwasher_power
+            switch: switch.demo_dishwasher
+            running: input_boolean.demo_dishwasher
+          - type: custom:jro-appliance-card
+            name: Unplugged
+            appliance: washer
+            power: sensor.demo_unplugged_power
+            switch: switch.demo_unplugged
+            running: input_boolean.demo_unplugged
+  - title: appliance-graph
+    path: appliance-graph
+    type: sections
+    sections:
+      - type: grid
+        cards:
+          - type: custom:jro-appliance-card
+            name: Washer
+            appliance: washer
+            power: sensor.demo_washer_power
+            switch: switch.demo_washer
+            running: input_boolean.demo_washer
+            graph: true
+          - type: custom:jro-appliance-card
+            name: Dryer
+            appliance: dryer
+            power: sensor.demo_dryer_power
+            switch: switch.demo_dryer
+            running: input_boolean.demo_dryer
+            graph: true
+          - type: custom:jro-appliance-card
+            name: Dishwasher
+            appliance: dishwasher
+            power: sensor.demo_dishwasher_power
+            switch: switch.demo_dishwasher
+            running: input_boolean.demo_dishwasher
+            graph: true
+          - type: custom:jro-appliance-card
+            name: Unplugged
+            appliance: washer
+            power: sensor.demo_unplugged_power
+            switch: switch.demo_unplugged
+            running: input_boolean.demo_unplugged
+            graph: true

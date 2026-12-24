@@ -1,0 +1,5 @@
+type: custom:jro-appliance-card
+appliance: dryer
+power: sensor.dryer_power
+switch: switch.dryer
+running: input_boolean.dryer_running

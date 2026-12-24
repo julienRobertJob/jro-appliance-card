@@ -1,0 +1,5 @@
+type: custom:jro-appliance-card
+appliance: dishwasher
+power: sensor.dishwasher_power
+switch: switch.dishwasher
+running: input_boolean.dishwasher_running

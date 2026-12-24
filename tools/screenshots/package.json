@@ -1,0 +1,12 @@
+{
+  "name": "jro-appliance-card-screenshots",
+  "private": true,
+  "type": "module",
+  "description": "Takes the README screenshots of jro-appliance-card from a real Home Assistant.",
+  "scripts": {
+    "shots": "node screenshots.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

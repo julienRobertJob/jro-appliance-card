@@ -1,0 +1,5 @@
+type: custom:jro-appliance-card
+appliance: washer
+power: sensor.washer_power
+switch: switch.washer
+running: input_boolean.washer_running
