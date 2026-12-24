@@ -1,5 +1,5 @@
 /* jro-appliance-card - lave-linge, sèche-linge, lave-vaisselle. Aucune dépendance. */
-const JRO_VERSION = "0.1.0";
+const JRO_VERSION = "1.0.0";
 const TYPES = {
   washer: { fr: "Lave-linge", en: "Washer", svg: '<circle cx="12" cy="14" r="5"/><path class="drum" d="M9 14q1.5-2 3 0t3 0"/>' },
   dryer: { fr: "Sèche-linge", en: "Dryer", svg: '<circle cx="12" cy="14" r="5"/><path class="drum" d="M12 14v-3M12 14l2.6 1.5M12 14l-2.6 1.5"/>' },
